@@ -1,0 +1,19 @@
+name: j_king_tv_app
+description: Simple lightweight HLS (m3u8) player for Android
+publish_to: "none"
+version: 5.6.7+36
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  video_player:   # for playing video
+  chewie:         # for video controls
+  connectivity_plus: ^6.1.5
+
+flutter:
+  uses-material-design: true
+dev_dependencies:
+  flutter_lints: ^6.0.0
